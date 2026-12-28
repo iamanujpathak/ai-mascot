@@ -1,0 +1,34 @@
+{
+  "name": "busy-spark",
+  "displayName": "Busy Spark: a mascot for every chat",
+  "description": "A small pixel mascot on each Copilot chat box that acts out what that chat is doing.",
+  "version": "0.3.0",
+  "publisher": "ai-mascot",
+  "engines": { "vscode": "^1.100.0" },
+  "extensionKind": ["ui"],
+  "categories": ["Other"],
+  "main": "./extension.js",
+  "activationEvents": ["onStartupFinished"],
+  "contributes": {
+    "chatPlugins": [{ "path": "./copilot", "when": "isWindows" }],
+    "commands": [
+      { "command": "busySpark.come", "title": "Bring the Mascots", "category": "Busy Spark" },
+      { "command": "busySpark.go", "title": "Send the Mascots Away", "category": "Busy Spark" }
+    ],
+    "configuration": {
+      "title": "Busy Spark",
+      "properties": {
+        "busySpark.startWithEditor": {
+          "type": "boolean",
+          "default": false,
+          "description": "Have the mascots there as soon as the editor opens. Otherwise they come with your first message, and nothing runs until then."
+        },
+        "busySpark.python": {
+          "type": "string",
+          "default": "pythonw",
+          "description": "The Python (3.10 or newer) that shows the mascots."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": ".\\spark.cmd SessionStart",
+        "cwd": "${PLUGIN_ROOT}",
+        "timeout": 5
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "type": "command",
+        "command": ".\\spark.cmd UserPromptSubmit",
+        "cwd": "${PLUGIN_ROOT}",
+        "timeout": 5
+      }
+    ],
+    "PreToolUse": [
+      {
+        "type": "command",
+        "command": ".\\spark.cmd PreToolUse",
+        "cwd": "${PLUGIN_ROOT}",
+        "timeout": 5
+      }
+    ],
+    "PostToolUse": [
+      {
+        "type": "command",
+        "command": ".\\spark.cmd PostToolUse",
+        "cwd": "${PLUGIN_ROOT}",
+        "timeout": 5
+      }
+    ],
+    "PreCompact": [
+      {
+        "type": "command",
+        "command": ".\\spark.cmd PreCompact",
+        "cwd": "${PLUGIN_ROOT}",
+        "timeout": 5
+      }
+    ],
+    "SubagentStart": [
+      {
+        "type": "command",
+        "command": ".\\spark.cmd SubagentStart",
+        "cwd": "${PLUGIN_ROOT}",
+        "timeout": 5
+      }
+    ],
+    "SubagentStop": [
+      {
+        "type": "command",
+        "command": ".\\spark.cmd SubagentStop",
+        "cwd": "${PLUGIN_ROOT}",
+        "timeout": 5
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": ".\\spark.cmd Stop",
+        "cwd": "${PLUGIN_ROOT}",
+        "timeout": 5
+      }
+    ]
+  }
+}

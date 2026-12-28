@@ -1,0 +1,9 @@
+{
+  "name": "busy-spark",
+  "version": "0.3.0",
+  "description": "A small pixel mascot on Claude Code's message box that acts out what this chat is doing. One per chat.",
+  "author": { "name": "ai-mascot" },
+  "keywords": ["mascot", "pixel-art", "mod", "desktop", "terminal"],
+  "engines": { "claude-code": ">=2.1.334" },
+  "types": "./types/index.d.ts"
+}

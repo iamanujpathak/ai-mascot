@@ -1,0 +1,5 @@
+{
+  "name": "ai-mascot",
+  "owner": { "name": "ai-mascot" },
+  "plugins": [{ "name": "busy-spark", "source": "./plugin" }]
+}
